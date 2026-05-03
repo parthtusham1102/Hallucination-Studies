@@ -1,0 +1,8 @@
+.*/
+.DS_STORE
+__pycache__
+tests/__pycache__/
+*.log
+*backup
+*_pipeline_results/
+data/

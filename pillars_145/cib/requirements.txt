@@ -1,0 +1,6 @@
+boto3
+matplotlib
+hypothesis
+pytest
+beautifulsoup4
+dataclasses-json
