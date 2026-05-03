@@ -1,8 +1,8 @@
 # Hallucination Detection and Reduction
 
-## 6) How to Reproduce / Continue
+## 1) How to Reproduce / Continue
 
-### 6.1 Environment
+### 1.1 Environment
 
 Install dependencies:
 
@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 Configure AWS credentials/profile for Bedrock access.
 
-### 6.2 Run selected benchmarks
+### 1.2 Run selected benchmarks
 
 Examples:
 
@@ -22,7 +22,7 @@ python run_pillar3_full.py
 python run_pillar3_30samples.py
 ```
 
-### 6.3 Generate/inspect reports
+### 1.3 Generate/inspect reports
 
 Use existing report scripts (e.g., `generate_pillar2_report.py`) and inspect outputs in `final_html/`.
 
